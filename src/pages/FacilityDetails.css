@@ -1,0 +1,90 @@
+.details-page { padding: 2rem 1rem; }
+.details-inner { max-width: 700px; margin: 0 auto; }
+.back-link {
+  display: inline-block;
+  color: #1a5276;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+.back-link:hover { text-decoration: underline; }
+.details-card {
+  background: white;
+  border: 1.5px solid #d6eaf8;
+  border-radius: 14px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.details-header { display: flex; gap: 1rem; align-items: flex-start; flex-wrap: wrap; }
+.details-name { font-size: 1.5rem; font-weight: 800; color: #1a3a52; margin: 0 0 0.5rem; }
+.details-type {
+  display: inline-block;
+  background: #d6eaf8;
+  color: #1a5276;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+.emergency-badge {
+  display: inline-block;
+  background: #fdecea;
+  color: #c0392b;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.demo-notice-inline {
+  background: #fff3cd;
+  color: #856404;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+.details-info { margin: 0; }
+.detail-row {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 0.5rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #f0f4f8;
+}
+.detail-row:last-child { border-bottom: none; }
+.detail-row dt { font-weight: 700; color: #555; font-size: 0.9rem; }
+.detail-row dd { margin: 0; color: #333; font-size: 0.95rem; }
+.details-services h2 { font-size: 1.1rem; color: #1a3a52; margin: 0 0 0.75rem; }
+.services-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.service-item {
+  background: #eafaf1;
+  color: #1e8449;
+  padding: 0.3rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.details-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn-directions, .btn-call {
+  flex: 1;
+  display: block;
+  text-align: center;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+.btn-directions { background: #1a5276; color: white; }
+.btn-directions:hover { background: #154360; }
+.btn-call { background: #27ae60; color: white; }
+.btn-call:hover { background: #1e8449; }
+@media (max-width: 480px) {
+  .details-actions { flex-direction: column; }
+  .details-card { padding: 1.25rem; }
+}

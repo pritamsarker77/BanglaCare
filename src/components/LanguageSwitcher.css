@@ -1,0 +1,15 @@
+.lang-switcher {
+  margin-left: auto;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  border: 1.5px solid rgba(255,255,255,0.4);
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.lang-switcher:hover { background: rgba(255,255,255,0.3); }
+.lang-switcher:focus-visible { outline: 3px solid #f39c12; outline-offset: 2px; }

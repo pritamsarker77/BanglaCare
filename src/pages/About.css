@@ -1,0 +1,39 @@
+.about-page { padding: 2rem 1rem; }
+.about-inner { max-width: 900px; margin: 0 auto; }
+.about-hero {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1a5276, #2e86c1);
+  color: white;
+  border-radius: 14px;
+}
+.about-icon { font-size: 3rem; display: block; margin-bottom: 0.5rem; }
+.about-hero h1 { margin: 0 0 0.5rem; font-size: 1.8rem; }
+.about-subtitle { margin: 0; opacity: 0.9; }
+.about-disclaimer {
+  background: #fff3cd;
+  color: #856404;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+  border-left: 4px solid #ffc107;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 1.25rem;
+}
+.about-section {
+  background: white;
+  border: 1.5px solid #d6eaf8;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+.about-section h2 { color: #1a3a52; font-size: 1.1rem; margin: 0 0 0.75rem; }
+.about-section p { color: #555; line-height: 1.6; margin: 0; }
+@media (max-width: 600px) {
+  .about-grid { grid-template-columns: 1fr; }
+}

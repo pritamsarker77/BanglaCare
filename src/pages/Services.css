@@ -1,0 +1,9 @@
+.services-page { padding: 2rem 1rem; }
+.page-inner { max-width: 1200px; margin: 0 auto; }
+.services-page h1 { color: #1a3a52; font-size: 1.8rem; margin-bottom: 0.5rem; }
+.services-intro { color: #555; margin-bottom: 2rem; max-width: 600px; }
+.services-grid-full {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
