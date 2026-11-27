@@ -1,4 +1,5 @@
 # BanglaCare
+<<<<<<< HEAD
 
 A bilingual (Bangla/English) healthcare service discovery web application for Bangladesh.
 
@@ -187,3 +188,6 @@ See the `docs/` directory for full HCI documentation.
 ## License
 
 This is a university HCI project for educational and portfolio purposes.
+=======
+Human-Centered Healthcare Information &amp; Service Navigation
+>>>>>>> 90f4fb153e5ef39c3b934d6661d9c55c50170160
